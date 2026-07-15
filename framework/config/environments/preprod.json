@@ -1,0 +1,9 @@
+{
+  "environment": "PreProd",
+  "base_url": "https://qa.yourapplication.com",
+  "browser": "chromium",
+  "headless": false,
+  "timeout": 30000,
+  "username": "PreProd_user",
+  "password": "PreProd_password"
+}

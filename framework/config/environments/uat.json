@@ -1,0 +1,9 @@
+{
+  "environment": "uat",
+  "base_url": "https://uat.yourapplication.com",
+  "browser": "chromium",
+  "headless": false,
+  "timeout": 30000,
+  "username": "uat_user",
+  "password": "uat_password"
+}

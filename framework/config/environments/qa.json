@@ -1,0 +1,9 @@
+{
+  "environment": "QA",
+  "base_url": "https://qa.yourapplication.com",
+  "browser": "chromium",
+  "headless": false,
+  "timeout": 30000,
+  "username": "qa_user",
+  "password": "qa_password"
+}
